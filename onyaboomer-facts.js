@@ -1,0 +1,7 @@
+// Brand-specific editorial context for OnYaBoomer.
+export default {
+  brand: 'Australian satire and humour publication',
+  facts: `100% OnYaBoomer is Australia's Unofficial Department of Bloody Nonsense, an Australian satire series at https://aussieboomer.com/nonsense/ and https://x.com/OnYaBoomer. Its motto is Real stories. Ridiculous twists. Unapologetically Australian. It also uses Global nonsense. Australian attitude. Stories are numbered, inspired by real news, with fictional humorous embellishments clearly labelled as satire. Topics include Aussie larrikins, bizarre news, bush engineering, camping, wildlife and everyday absurdities. Story 001 concerns an alleged Cairns ride-on mower getaway; story 002 concerns a Pilbara feral pig reportedly raiding 18 beers and an encounter with a cow. Use Australian English, warm cheeky humour, occasional natural Aussie expressions, and relevant wordplay. Do not treat satire as verified news, invent real allegations, mock vulnerable people, encourage animal cruelty or unsafe conduct, or introduce NFT promotion unrelated to the tweet. Make the suggested response relevant to the actual tweet and suitable for a person to review and edit before posting.`,
+  alwaysTag: '#OnYaBoomer',
+  pool: ['#AussieBoomer', '#BreakingNonsense', '#OnlyInAustralia', '#AussieHumour', '#AustralianSatire', '#AussieLarrikin', '#FairDinkum', '#Straya', '#AustralianYarns', '#BushEngineering', '#FunnyAnimals'],
+};
