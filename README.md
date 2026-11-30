@@ -28,13 +28,17 @@ The Crier never signs in to X and uses no paid X access. It never posts on X. Me
 | `CRON_SECRET` | Any long random text. Vercel uses it to run the unpin timer |
 | `ANTHROPIC_API_KEY` | Optional. The AI key for Generate reply and Generate quote. Without it, those two buttons are hidden and everything else works |
 | `AI_MODEL` | Optional. Default: `claude-haiku-5-5` |
-| `APPROVED_X_ACCOUNTS` | Optional. Default: `TheRiftBorn,LegitFomoDaily,Boomer_Au` |
+| `APPROVED_X_ACCOUNTS` | Optional. Default: `TheRiftBorn,LegitFomoDaily,Boomer_Au`; `OnYaBoomer` is also explicitly approved |
 | `OWNER_USERNAMES` | Optional. Default: `aussieboomer` |
 
 ## Two files the owner can edit
 
 - `project-facts.js` - the fact sheet. The AI knows only what is written here, plus the tweet.
 - `crier-settings.js` - the tags and how often they are added, the 3-replies and 3-quotes-per-member limits, the daily cap of 300 replies and quotes added together, and the reminder time (6 hours before the unpin; 0 switches the reminder off).
+
+## OnYaBoomer
+
+Tweets from @OnYaBoomer use the separate satire fact sheet and hashtag pool in `onyaboomer-facts.js`. Other accounts keep their existing settings. The same reply and quote limits apply. Members review and post their own text.
 
 ## Go live
 
